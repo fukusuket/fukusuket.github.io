@@ -42,3 +42,12 @@ date,vendor,iocs,title,blog url
 2026-12-01,The Hacker News,5,"URGENT: Active iOS Exploits via Poisoned JavaScript on BBC, Zoom, CNN and Other Major Websites",https://zimperium.com/blog/urgent-ios-exploits-are-being-actively-deployed-via-poisoned-javascript-on-bbc-zoom-cnn-and-other-major-websites
 2026-12-01,The Hacker News,19,The Rise and Rise of DarkSword attacks,https://www.iverify.com/blog/the-rise-and-rise-of-darksword-attacks
 2026-12-01,The Hacker News,58,"3,821 Philippine casino sites frame Coruna and DarkSword | Ohey",https://ohey.ca/research/coruna-darksword-philippine-casino-network/
+2026-12-02,Unit42(Palo Alto Networks),12,Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA,https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
+2026-11-26,DarkReading,120,Volant Manticore: Flying Under the Radar - Check Point Research,https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/
+2026-11-30,DarkReading,20,"TrojanPony: A Live Skills Malware Campaign spreading in the wild, over 480 marketplaces and reposito",https://www.air.security/blog-posts/trojanpony
+2026-11-30,DarkReading,10,From BlackCat to Panda Workshop: Inside the Evolving C2 Panel Behind RATHat | Cleafy,https://www.cleafy.com/cleafy-labs/from-blackcat-to-panda-workshop-inside-the-evolving-c2-panel-behind-rathat
+2026-11-26,The Hacker News,6,PolinRider Returns: Hijacked npm Packages Use Ethereum Blockchain to Conceal Malware Infrastructure ,https://www.ox.security/blog/polinrider-returns-hijacked-npm-packages-use-ethereum-blockchain-to-conceal-malware-infrastructure/
+2026-11-27,The Hacker News,22,RedOps: WeaveLotus Targets Southeast Asian Governments,https://socradar.io/blog/redops-weavelotus-southeast-asian-governments/
+2026-12-01,The Hacker News,23,"Optimizely Attack Hits Zoom, BBC, CNN With Skimmer, iOS Kits",https://socradar.io/blog/optimizely-attack-hits-zoom-bbc-cnn-with-skimmer-ios-kits/
+2026-12-01,The Hacker News,6,What the Optimizely incident reveals about third-party website scripts,https://fieldeffect.com/blog/optimizely-incident-third-party-website-scripts
+2026-12-02,The Hacker News,22,Silent takeover: New Android malware secretly streams screens,https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/
