@@ -1,0 +1,44 @@
+date,vendor,iocs,title,blog url
+2026-11-30,Unit42(Palo Alto Networks),28,The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting,https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/
+2026-12-01,Microsoft Security Blog,5,Threat actors use AI-assisted framework to target Linux systems,https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
+2026-11-27,piyolog,15,Incident report: what happened and what customers need to do | Chainstack Blog,https://chainstack.com/security-incident-nov-2026/
+2026-11-27,piyolog,38,ARTEX: Agentic Asbestos - Censys,https://censys.com/blog/artex-agentic-asbestos/
+2026-11-25,The Hacker News,53,"Deep Dive: Competing ClickFix Injections - Three Kits, Thirteen Injections, and One Compromised Word",https://urlscan.io/blog/2026/11/19/CompetingClickFixInjections/
+2026-11-25,The Hacker News,63,Dialing for Data: Inside the Com’s High-Profile Heists,https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/
+2026-11-25,The Hacker News,15,Inside UNC6671's Browser Implant · deoxy,https://deoxy.net/blog/inside-unc6671s-browser-implant/
+2026-11-25,The Hacker News,15,Inside a phishing panel used by ShinyHunters and BlackFile,https://pushsecurity.com/blog/inside-criminal-phishing-panel
+2026-11-26,The Hacker News,46,13 Malicious NuGet Packages Target .NET Developers With Fake Job Assessments | Socket,https://socket.dev/blog/malicious-nuget-packages-fake-job-assessments
+2026-11-26,The Hacker News,16,When patch day comes too late: MiCollab flaws exploited before disclosure | Accenture APEX Labs,https://accenture.github.io/cyber-intelligence/micollab-exploitation/
+2026-11-26,The Hacker News,61,PolinRider Moves to Python with an Ethereum Calldata Loader | SafeDep,https://safedep.io/blog/polinrider-python-loader-ethereum-calldata
+2026-11-26,The Hacker News,6,Contagious Interview - One Interview Away From Infection - JFrog Security Research,https://research.jfrog.com/post/accurasofthire-fake-interview/
+2026-11-26,The Hacker News,15,PolinRider is A/B Testing its Way Past Your Detections | OpenSourceMalware,https://opensourcemalware.com/blog/polinrider-is-a-b-testing-its-way-past-your-detections
+2026-11-26,The Hacker News,3,PolinRider: Malicious Coding Assignments Steal Developer Secrets | Abnormal AI,https://abnormal.ai/blog/polinrider-fake-coding-assignments
+2026-11-26,The Hacker News,10,The Take-Home Test That Runs on Your Work Laptop: Inside the AccuraSoftHire Fake Interview Campaign ,https://www.stepsecurity.io/blog/accurasofthire-fake-interview-developer-machines
+2026-11-26,The Hacker News,46,PolinRider Switches to Ethereum C2 in 30+ Repositories | SafeDep,https://safedep.io/polinrider-ethereum-c2-github-repositories/
+2026-11-27,The Hacker News,7,SleeperWidget: How Ad-Driven Installs Activate Hidden Browser Extension Behavior | Microsoft Browser,https://microsoftedge.github.io/edgevr/posts/SleeperWidget-How-Ad-Driven-Installs-Activate-Hidden-Browser-Extension-Behavior/
+2026-11-27,The Hacker News,12,"Open by Default, Already Occupied: Threat Actors are Renting your Compute",https://www.rapid7.com/blog/post/tr-self-hosted-ai-renting-compute-exposed-servers/
+2026-11-27,The Hacker News,18,Inside SilentNET: Analysis of a Java-Based Infostealer with Blockchain-Based C2,https://www.malwation.com/blog/inside-silentnet-analysis-of-a-java-based-infostealer-with-blockchain-based-c2
+2026-11-27,The Hacker News,102,“CartJacked” – One in 195 Online Shops Was Hijacked,https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked
+2026-11-27,The Hacker News,23,Behind the Power Outage: Unmasking a New Intrusion Vector in Enterprise Infrastructure Tools | SECUR,https://www.security.com/threat-intelligence/power-management-software-attack-vector
+2026-11-27,The Hacker News,32,Software Supply Chain Attack via the Official SoftwareOK Website: Tampering with Q-Dir and DesktopOK,https://asec.ahnlab.com/en/96827/
+2026-11-27,The Hacker News,19,Vinci RAT Delivered Through a Malicious Microsoft Store App | eSentire,https://www.esentire.com/blog/vinci-rat-lives-in-the-microsoft-store
+2026-11-30,The Hacker News,28,"182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal | CloudSEK",https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal
+2026-11-30,The Hacker News,26,"Flying Eagle Android RAT: Leaked Source Code, 170 Active Servers, and a New Platform Called Night Dr",https://hunt.io/blog/flying-eagle-android-rat-170-servers-night-dragon
+2026-11-30,The Hacker News,77,Agentic Attacks in the Wild: ARTEX & Offensive AI Frameworks | Wiz Blog,https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks
+2026-11-30,The Hacker News,8,Recent Trends and Tactics of Agentic AI Attacks,https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/
+2026-11-30,The Hacker News,70,月入或达50万元：揭秘GreedyRat僵尸网络利用全球 Android 电视盒子构建的黑产变现体系,https://blog.xlab.qianxin.com/greedyrat-large-scale-malicious-resource-monetization-through-the-abuse-of-legitimate-commercial-ecosystems/
+2026-12-01,The Hacker News,35,Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society - The Citizen Lab,https://citizenlab.ca/research/surfacing-malware-targeting-azerbaijani-civil-society/
+2026-12-01,The Hacker News,5,Uncovering an ARTEX-Linked Offensive Operation in the Wild,https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/
+2026-12-01,The Hacker News,14,"Game Cheats, Real Theft: Malware Lures Across 3,500+ Hugging Face Spaces - JFrog Security Research",https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/
+2026-12-01,The Hacker News,92,Exposing AdFection: How Discover-Tech Turned Targeted Ads Into a Pipeline for Zero-Click Mercenary S,https://citizenlab.ca/research/how-discover-tech-turned-targeted-ads-into-a-pipeline-for-spyware/
+2026-12-01,The Hacker News,34,ADINT: Weaponized Ad Tech for Zero-Click Spyware and Mass Identity Vacuuming,https://blog.confiant.com/p/adint-weaponized-ad-tech-for-zero-click-spyware-and-mass-identity-vacuuming
+2026-12-01,The Hacker News,21,OPTIMJACK: Optimizely-Hosted Scripts Loaded a Crypto Clipper and Card Skimmer on 178 Organizations -,https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer
+2026-12-01,The Hacker News,6,Optimizely Supply Chain Attack Distributes Malware Across Global Brands | Socket,https://socket.dev/blog/optimizely-supply-chain-attack
+2026-12-01,The Hacker News,9,Web Experimentation security incident update,https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update
+2026-12-01,The Hacker News,66,"Poisoned Scripts on BBC, Zoom and Other Major Websites Linked to iPhone Exploit Loaders | InfoSteale",https://www.infostealers.com/article/poisoned-scripts-on-bbc-zoom-and-other-major-websites-linked-to-iphone-exploit-loaders/
+2026-12-01,The Hacker News,49,"DarkSword router's iOS 26 route, C10, is switched off | Ohey",https://ohey.ca/research/darksword-router-ios-26-c10/
+2026-12-01,The Hacker News,5,GhostWave: the DarkSword fork for iOS 18.7 and iOS 26 | Ohey,https://ohey.ca/threats/ios-exploits/ghostwave/
+2026-12-01,The Hacker News,191,OPTIMJACK: the iPhone exploit on BBC and Zoom is for rent | Ohey,https://ohey.ca/research/optimjack-iphone-exploit-router-for-rent/
+2026-12-01,The Hacker News,5,"URGENT: Active iOS Exploits via Poisoned JavaScript on BBC, Zoom, CNN and Other Major Websites",https://zimperium.com/blog/urgent-ios-exploits-are-being-actively-deployed-via-poisoned-javascript-on-bbc-zoom-cnn-and-other-major-websites
+2026-12-01,The Hacker News,19,The Rise and Rise of DarkSword attacks,https://www.iverify.com/blog/the-rise-and-rise-of-darksword-attacks
+2026-12-01,The Hacker News,58,"3,821 Philippine casino sites frame Coruna and DarkSword | Ohey",https://ohey.ca/research/coruna-darksword-philippine-casino-network/
