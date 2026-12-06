@@ -1,0 +1,49 @@
+date,vendor,iocs,title,blog url
+2026-12-04,Check Point,138,Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players,https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/
+2026-12-02,Arctic Wolf,11,Agentic Intrusions in the Wild: Familiar Tactics at an Unprecedented Speed,https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/
+2026-11-30,Unit42(Palo Alto Networks),28,The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting,https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/
+2026-12-02,Unit42(Palo Alto Networks),12,Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA,https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
+2026-12-03,Cyble,49,Decoding ShinyHunters: Separating the Real Operators from the Imposters,https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/
+2026-12-01,Microsoft Security Blog,5,Threat actors use AI-assisted framework to target Linux systems,https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
+2026-12-03,Microsoft Security Blog,40,Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor,https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/
+2026-12-03,Securelist,25,From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in a,https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/
+2026-12-04,BleepingComputer,26,OpenEMR Electronic Health Record Platform Under Siege  | Blog | VulnCheck,https://www.vulncheck.com/blog/openemr-under-siege
+2026-12-04,piyolog,26,UltraMob: Android and iOS Spyware framework - Osservatorio Nessuno,https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/
+2026-11-30,The Hacker News,70,月入或达50万元：揭秘GreedyRat僵尸网络利用全球 Android 电视盒子构建的黑产变现体系,https://blog.xlab.qianxin.com/greedyrat-large-scale-malicious-resource-monetization-through-the-abuse-of-legitimate-commercial-ecosystems/
+2026-12-01,The Hacker News,35,Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society - The Citizen Lab,https://citizenlab.ca/research/surfacing-malware-targeting-azerbaijani-civil-society/
+2026-12-01,The Hacker News,5,Uncovering an ARTEX-Linked Offensive Operation in the Wild,https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/
+2026-12-01,The Hacker News,14,"Game Cheats, Real Theft: Malware Lures Across 3,500+ Hugging Face Spaces - JFrog Security Research",https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/
+2026-12-01,The Hacker News,92,Exposing AdFection: How Discover-Tech Turned Targeted Ads Into a Pipeline for Zero-Click Mercenary S,https://citizenlab.ca/research/how-discover-tech-turned-targeted-ads-into-a-pipeline-for-spyware/
+2026-12-01,The Hacker News,34,ADINT: Weaponized Ad Tech for Zero-Click Spyware and Mass Identity Vacuuming,https://blog.confiant.com/p/adint-weaponized-ad-tech-for-zero-click-spyware-and-mass-identity-vacuuming
+2026-12-01,The Hacker News,21,OPTIMJACK: Optimizely-Hosted Scripts Loaded a Crypto Clipper and Card Skimmer on 178 Organizations -,https://www.stepsecurity.io/blog/optimjack-optimizely-hosted-scripts-crypto-clipper-card-skimmer
+2026-12-01,The Hacker News,6,Optimizely Supply Chain Attack Distributes Malware Across Global Brands | Socket,https://socket.dev/blog/optimizely-supply-chain-attack
+2026-12-01,The Hacker News,9,Web Experimentation security incident update,https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update
+2026-12-01,The Hacker News,66,"Poisoned Scripts on BBC, Zoom and Other Major Websites Linked to iPhone Exploit Loaders | InfoSteale",https://www.infostealers.com/article/poisoned-scripts-on-bbc-zoom-and-other-major-websites-linked-to-iphone-exploit-loaders/
+2026-12-01,The Hacker News,6,What the Optimizely incident reveals about third-party website scripts,https://fieldeffect.com/blog/optimizely-incident-third-party-website-scripts
+2026-12-01,The Hacker News,49,"DarkSword router's iOS 26 route, C10, is switched off | Ohey",https://ohey.ca/research/darksword-router-ios-26-c10/
+2026-12-01,The Hacker News,5,GhostWave: the DarkSword fork for iOS 18.7 and iOS 26 | Ohey,https://ohey.ca/threats/ios-exploits/ghostwave/
+2026-12-01,The Hacker News,191,OPTIMJACK: the iPhone exploit on BBC and Zoom is for rent | Ohey,https://ohey.ca/research/optimjack-iphone-exploit-router-for-rent/
+2026-12-01,The Hacker News,5,"URGENT: Active iOS Exploits via Poisoned JavaScript on BBC, Zoom, CNN and Other Major Websites",https://zimperium.com/blog/urgent-ios-exploits-are-being-actively-deployed-via-poisoned-javascript-on-bbc-zoom-cnn-and-other-major-websites
+2026-12-01,The Hacker News,19,The Rise and Rise of DarkSword attacks,https://www.iverify.com/blog/the-rise-and-rise-of-darksword-attacks
+2026-12-01,The Hacker News,58,"3,821 Philippine casino sites frame Coruna and DarkSword | Ohey",https://ohey.ca/research/coruna-darksword-philippine-casino-network/
+2026-12-02,The Hacker News,22,Silent takeover: New Android malware secretly streams screens,https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/
+2026-12-03,The Hacker News,3,DomainTools Investigations | Iran's Intelligence Group 13,https://dti.domaintools.com/research/irans-intelligence-group-13
+2026-12-03,The Hacker News,9,DomainTools Investigations | European Refrigeration Systems Cyber Sabotage. An Intelligence Assessme,https://dti.domaintools.com/research/european-refrigeration-systems-cyber-sabotage
+2026-12-03,The Hacker News,33,Lunex Stealer adds a new delivery route: a multi-stage JavaScript and PowerShell chain  | ThreatDown,https://www.threatdown.com/blog/lunex-stealer/
+2026-12-03,The Hacker News,20,DevGating: The PyPI Malware That Stays Silent Until It Finds a Developer,https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer
+2026-12-03,The Hacker News,10,From Phishing Email to Azalea Agent: Uncovering a Multi-Stage Attack on Ukrainian Government Bodies ,https://www.seqrite.com/blog/from-phishing-email-to-azalea-agent-uncovering-a-multi-stage-attack-on-ukrainian-government-bodies/
+2026-12-03,The Hacker News,115,Meet the GoodGuys: a fake expert interview phishing campaign,https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown
+2026-12-03,The Hacker News,7,Inside A Brazilian Telegram Shop Selling Stolen Cards From The World’s Top Bank’s Customers | CloudS,https://www.cloudsek.com/blog/brazilian-telegram-marketplace-35000-stolen-payment-cards-top-banks
+2026-12-03,The Hacker News,19,ARTEX: Attackers Adopted This AI Pentesting Tool in Three Months. Leaked Secrets Are Its Fastest Way,https://www.stepsecurity.io/blog/artex-ai-pentesting-tool-attackers-leaked-secrets
+2026-12-03,The Hacker News,24,On-Chain and Out of Reach: ClickFix Campaign Delivers Windows and macOS Malware from the Blockchain ,https://www.pointwild.com/threat-intelligence/on-chain-and-out-of-reach-clickfix-campaign-delivers-windows-and-macos-malware-from-the-blockchain/
+2026-12-03,The Hacker News,12,Polymarket wallet drainer served from DebugBear's script CDN | Ohey,https://ohey.ca/research/polymarket-debugbear-wallet-drainer/
+2026-12-03,The Hacker News,9,Polymarket Breach Alert: Wallet-Draining Code Found in a Third-Party Script | InfoStealers,https://www.infostealers.com/article/polymarket-breach-alert-wallet-draining-code-found-in-a-third-party-script/
+2026-12-04,The Hacker News,18,Уязвимость десериализации VIEWSTATE: угроза от Obstinate Mogwai,https://rt-solar.ru/solar-4rays/blog/4329/
+2026-12-04,The Hacker News,12,PowerPool malware exploits zero-day vulnerability,https://www.eset.com/blog/en/research/powerpool-malware-exploits-zero-day-vulnerability/
+2026-12-04,The Hacker News,110,"Obstinate Mogwai: анализ бэкдоров Donnect, DimanoRAT и веб-шелла AntSpy",https://rt-solar.ru/solar-4rays/blog/5544/
+2026-12-04,The Hacker News,274,Тактики и инструменты хакеров Obstinate Mogwai в атаках на IT и госкомпании,https://rt-solar.ru/solar-4rays/blog/4753/
+2026-12-04,The Hacker News,30,"Подробный технический анализ инструментария Obstinate Mogwai. 
+Часть 1: Новая версия бэкдора KingOf",https://rt-solar.ru/solar-4rays/blog/5441/
+2026-12-04,The Hacker News,24,Introducing the REF5961 intrusion set,https://www.elastic.co/security-labs/threat-command/introducing-the-ref5961-intrusion-set
+2026-12-05,The Hacker News,9,"Fake Apps Bypass Apple App Review, Then Rank First as Apple Ads | Hussein Saleh",https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/
+2026-12-05,The Hacker News,102,Internet Crime Complaint Center (IC3) | Cyber Actors Use Super Intelligence to Automate Attacks Agai,https://www.ic3.gov/PSA/2026/PSA261205
