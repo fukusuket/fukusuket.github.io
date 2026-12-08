@@ -51,3 +51,14 @@ date,vendor,iocs,title,blog url
 2026-12-05,The Hacker News,26,OpenEMR Electronic Health Record Platform Under Siege  | Blog | VulnCheck,https://www.vulncheck.com/blog/openemr-under-siege
 2026-12-07,The Hacker News,148,Patchwork Exposed: Revealing the Tradecraft and Operations | Group-IB Blog,https://www.group-ib.com/blog/patchwork-exposed/
 2026-12-07,The Hacker News,19,Patchwork Continues to Deliver BADNEWS to the Indian Subcontinent,https://unit42.paloaltonetworks.com/unit42-patchwork-continues-deliver-badnews-indian-subcontinent/
+2026-12-09,Huntress Labs,27,QuickBooks Tech Support Scam Hides an Account in QBO,https://www.huntress.com/blog/quickbooks-tech-support-scam
+2026-12-08,BleepingComputer,17,LawfulRAT: Rust-Based macOS RAT Poses as TradingView,https://www.jamf.com/blog/lawfulrat-macos-rat/
+2026-12-09,piyolog,5,HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems - Security - HashiCorp Discuss,https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+2026-12-09,piyolog,18,Stolen HashiCorp release keys put Terraform and Vault users at risk,https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk
+2026-12-09,piyolog,50,Six Payloads in 80 Minutes: How the HashiCorp CI Attacker Adapted When Their Workflows Were Held - S,https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline
+2026-12-09,piyolog,30,HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog,https://blog.flatt.tech/entry/hashicorp_repo_compromise
+2026-12-09,piyolog,5,"HashiCorp signing keys stolen, repos tampered with",https://www.thestack.technology/hashicorp-signing-keys-stolen-repos-tampered-with/
+2026-12-08,The Hacker News,14,Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories | SafeDep,https://safedep.io/blog/hashicorp-ci-bot-secret-theft
+2026-12-08,The Hacker News,20,AI Agents Are Hacking Online Retailers for $25 a Company,https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company
+2026-12-08,The Hacker News,15,Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance,https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/
+2026-12-08,The Hacker News,26,Fooling AI Agents: Web-Based Indirect Prompt Injection Observed in the Wild,https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/
