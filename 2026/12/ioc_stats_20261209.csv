@@ -43,3 +43,15 @@ date,vendor,iocs,title,blog url
 2026-12-08,The Hacker News,26,Fooling AI Agents: Web-Based Indirect Prompt Injection Observed in the Wild,https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/
 2026-12-09,piyolog,30,HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog,https://blog.flatt.tech/entry/hashicorp_repo_compromise
 2026-12-09,piyolog,5,"HashiCorp signing keys stolen, repos tampered with",https://www.thestack.technology/hashicorp-signing-keys-stolen-repos-tampered-with/
+2026-12-09,Check Point,13,Caspian Raven Targets Energy and Defense Across the Caucasus,https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/
+2026-12-09,Huntress Labs,28,Drupal Webshell Attack Builds a Microsoft 365 Phishing Page,https://www.huntress.com/blog/drupal-webshell-attack
+2026-12-09,Huntress Labs,9,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+2026-12-09,Zscaler ThreatLabz,6,China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack,https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
+2026-12-09,BleepingComputer,33,NemesIIS: Exploitation Attempts and ASP.NET Machine Key Targeting - Blackpoint Cyber,https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/
+2026-12-05,piyolog,12,How Perplexity defended against an autonomous AI attacker,https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker
+2026-12-04,DarkReading,10,VAPOR PANDA Uses AI-Driven ARTEX to Grow Global Espionage Campaign,https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/
+2026-12-07,DarkReading,22,Azure API Management advisory: what to check and how to hunt after recent attacks - Cloud Securitybl,https://anderskristiansen.com/post/2026/apim-legacy-access/
+2026-12-08,DarkReading,238,"Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads | Socket",https://socket.dev/blog/github-mops-stealer
+2026-12-05,The Hacker News,27,Medium,https://slowmist.medium.com/threat-intelligence-analysis-of-fomopeek-app-store-poisoning-and-ios-kernel-exploitation-e568762d11ca
+2026-12-09,The Hacker News,13,NemesIIS (CVE-2026-142748): What We Know So Far,https://blog.previdian.com/nemesiis-cve-2026-142748-what-we-know-so-far/
+2026-12-09,The Hacker News,9,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET | Huntress,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet?hnt=ihgbmxbgrtpk
