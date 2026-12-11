@@ -58,3 +58,11 @@ date,vendor,iocs,title,blog url
 2026-12-10,The Hacker News,6,NESTLE: TARGETED BY EMPERADOR & THE CABAL RANSOMWARE – THE RAVEN FILE,https://theravenfile.com/2026/12/09/nestle-targeted-by-emperador-the-cabal-ransomware/
 2026-12-09,piyolog,30,HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog,https://blog.flatt.tech/entry/hashicorp_repo_compromise
 2026-12-09,piyolog,5,"HashiCorp signing keys stolen, repos tampered with",https://www.thestack.technology/hashicorp-signing-keys-stolen-repos-tampered-with/
+2026-12-10,BleepingComputer,24,Contracon Ransomware Exposed: Ties to The Gentlemen and Krybit,https://socradar.io/blog/contracon-ransomware-the-gentlemen-krybit/
+2026-12-04,DarkReading,11,VAPOR PANDA Uses AI-Driven ARTEX to Grow Global Espionage Campaign,https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/
+2026-12-07,DarkReading,22,Azure API Management advisory: what to check and how to hunt after recent attacks - Cloud Securitybl,https://anderskristiansen.com/post/2026/apim-legacy-access/
+2026-12-08,DarkReading,238,"Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads | Socket",https://socket.dev/blog/github-mops-stealer
+2026-12-05,piyolog,12,How Perplexity defended against an autonomous AI attacker,https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker
+2026-12-10,The Hacker News,27,Medium,https://slowmist.medium.com/threat-intelligence-docsend-document-phishing-stealing-wallet-mnemonics-and-passwords-20c65a864821
+2026-12-11,The Hacker News,5,Walletlink: a malicious browser extension adapted for Fraud Operations | Cleafy,https://www.cleafy.com/cleafy-labs/walletlink-a-malicious-browser-extension-adapted-for-fraud-operations
+2026-12-11,The Hacker News,10,Breaking Out of Chrome’s Sandbox: A Native Messaging Backdoor Observed in Italy – D3Lab,https://www.d3lab.net/breaking-out-of-chromes-sandbox-a-native-messaging-backdoor-observed-in-italy/
