@@ -1,0 +1,60 @@
+date,vendor,iocs,title,blog url
+2026-12-10,Fortinet,26,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT
+2026-12-10,Google Cloud Threat Intelligence,22,From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDS,https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/
+2026-12-10,Cisco Talos,72,CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed),https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
+2026-12-04,Check Point,138,Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players,https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/
+2026-12-09,Check Point,13,Caspian Raven Targets Energy and Defense Across the Caucasus,https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/
+2026-12-09,Arctic Wolf,21,"NemesIIS (CVE-2026-142748), Unauthenticated Remote Code Execution in ASP.NET on .NET Framework, Expl",https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/
+2026-12-08,Huntress Labs,26,QuickBooks Tech Support Scam Hides an Account in QBO,https://www.huntress.com/blog/quickbooks-tech-support-scam
+2026-12-09,Huntress Labs,27,Drupal Webshell Attack Builds a Microsoft 365 Phishing Page,https://www.huntress.com/blog/drupal-webshell-attack
+2026-12-10,Huntress Labs,48,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+2026-12-08,Microsoft Security Blog,19,ClickFix campaign targets crypto users with AI coding agent,https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/
+2026-12-09,Symantec Threat Intelligence,43,NemesIIS and IIS2Bleed: Critical Microsoft IIS Flaws Put Web Servers at Risk,https://www.security.com/threat-intelligence/nemesiis-iis2bleed-iis-vulnerabilities
+2026-12-10,Volexity,51,StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing,https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/
+2026-12-07,CrowdStrike,12,LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities,https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/
+2026-12-09,CrowdStrike,6,CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally,https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/
+2026-12-09,Zscaler ThreatLabz,6,China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack,https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
+2026-12-10,Zscaler ThreatLabz,25,CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework,https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net
+2026-12-10,Elastic Security Labs,14,PHANTOMPULSE revisited: a new resolver and persistent PowerShell,https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell
+2026-12-10,Elastic Security Labs,42,Beyond the exploit: Hunting NemesIIS post-exploitation in the wild,https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis
+2026-12-09,BleepingComputer,5,"HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 9, 2026) - Securit",https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
+2026-12-10,BleepingComputer,13,NemesIIS (CVE-2026-142748): What We Know So Far,https://blog.previdian.com/nemesiis-cve-2026-142748-what-we-know-so-far/
+2026-12-10,BleepingComputer,15,NemesIIS (CVE-2026-142748) and iis2bleed… | Binary Defense,https://binarydefense.com/resources/blog/nemesiis-cve-2026-142748-remote-code-execution-in-classic-asp-net-on-iis
+2026-12-10,BleepingComputer,37,New Ransomware Operator Exploits Fortinet Vulnerability Duo,https://www.forescout.com/blog/new-ransomware-operator-exploits-fortinet-vulnerability-duo/
+2026-12-04,The Hacker News,25,"PhantomNet backdoor 2026: analysis and links to EAGERBEE, ShadowRelay, and HelloNet | Securelist",https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/
+2026-12-04,The Hacker News,18,Уязвимость десериализации VIEWSTATE: угроза от Obstinate Mogwai,https://rt-solar.ru/solar-4rays/blog/4329/
+2026-12-04,The Hacker News,12,PowerPool malware exploits zero-day vulnerability,https://www.eset.com/blog/en/research/powerpool-malware-exploits-zero-day-vulnerability/
+2026-12-04,The Hacker News,110,"Obstinate Mogwai: анализ бэкдоров Donnect, DimanoRAT и веб-шелла AntSpy",https://rt-solar.ru/solar-4rays/blog/5544/
+2026-12-04,The Hacker News,274,Тактики и инструменты хакеров Obstinate Mogwai в атаках на IT и госкомпании,https://rt-solar.ru/solar-4rays/blog/4753/
+2026-12-04,The Hacker News,30,"Подробный технический анализ инструментария Obstinate Mogwai. 
+Часть 1: Новая версия бэкдора KingOf",https://rt-solar.ru/solar-4rays/blog/5441/
+2026-12-04,The Hacker News,23,Introducing the REF5961 intrusion set,https://www.elastic.co/security-labs/threat-command/introducing-the-ref5961-intrusion-set
+2026-12-05,The Hacker News,26,UltraMob: Android and iOS Spyware framework - Osservatorio Nessuno,https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/
+2026-12-05,The Hacker News,9,"Fake Apps Bypass Apple App Review, Then Rank First as Apple Ads | Hussein Saleh",https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/
+2026-12-05,The Hacker News,26,OpenEMR Electronic Health Record Platform Under Siege  | Blog | VulnCheck,https://www.vulncheck.com/blog/openemr-under-siege
+2026-12-05,The Hacker News,102,Internet Crime Complaint Center (IC3) | Cyber Actors Use Super Intelligence to Automate Attacks Agai,https://www.ic3.gov/PSA/2026/PSA261205
+2026-12-07,The Hacker News,148,Patchwork Exposed: Revealing the Tradecraft and Operations | Group-IB Blog,https://www.group-ib.com/blog/patchwork-exposed/
+2026-12-07,The Hacker News,19,Patchwork Continues to Deliver BADNEWS to the Indian Subcontinent,https://unit42.paloaltonetworks.com/unit42-patchwork-continues-deliver-badnews-indian-subcontinent/
+2026-12-08,The Hacker News,14,Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories | SafeDep,https://safedep.io/blog/hashicorp-ci-bot-secret-theft
+2026-12-08,The Hacker News,60,Seven Payloads in 80 Minutes: How the HashiCorp CI Attacker Adapted When Their Workflows Were Held -,https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline
+2026-12-08,The Hacker News,19,Stolen HashiCorp release keys put Terraform and Vault users at risk,https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk
+2026-12-08,The Hacker News,5,"HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 9, 2026) - Securit",https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+2026-12-08,The Hacker News,20,AI Agents Are Hacking Online Retailers for $25 a Company,https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company
+2026-12-08,The Hacker News,16,Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance,https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/
+2026-12-08,The Hacker News,26,Fooling AI Agents: Web-Based Indirect Prompt Injection Observed in the Wild,https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/
+2026-12-09,The Hacker News,48,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET | Huntress,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet?hnt=ihgbmxbgrtpk
+2026-12-10,The Hacker News,30,Inside the Slaiclind ClickFix Attack Chain – CyberProof,https://www.cyberproof.com/blog/inside-the-slaiclind-clickfix-attack-chain/
+2026-12-10,The Hacker News,27,NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framewo,https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework/
+2026-12-10,The Hacker News,19,"Beyond Recon: What Cynet Telemetry Reveals About NemesIIS (CVE-2026-142748) Ransomware Staging, ARTE",https://www.cynet.com/blog/beyond-recon-what-cynet-telemetry-reveals-about-nemesiis-cve-2026-142748-ransomware-staging-artex-fleet-and-active-post-exploitation/
+2026-12-10,The Hacker News,40,NemesIIS: Exploitation Attempts and ASP.NET Machine Key Targeting - Blackpoint Cyber,https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/
+2026-12-10,The Hacker News,35,Mass exploitation of NemesIIS (CVE-2026-142748) against IIS servers,https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748
+2026-12-10,The Hacker News,7,QuartzLine’s Update Checker Routine Hides a Multi-Stage Persistence Campaign | TrendAI (US),https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/quartzline-campaign
+2026-12-10,The Hacker News,34,QuartzLine: A working PDF viewer with a backdoor inside | Expel,https://expel.com/blog/quartzline-a-working-pdf-viewer-with-a-backdoor-inside/
+2026-12-10,The Hacker News,23,A signed PDF viewer that quietly takes orders: the QuartzLine “zenith” backdoor - rogueauthority.org,https://rogueauthority.org/quartzline-signed-pdf-viewer-zenith-backdoor
+2026-12-10,The Hacker News,12,Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA,https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
+2026-12-10,The Hacker News,55,Malware Melofee: New Versions of Linux Implant,https://www.stormshield.com/news/cti-melofee-linux-implant-and-new-variants/
+2026-12-10,The Hacker News,7,New Zero-Detection Variant of Melofee Backdoor from Winnti Strikes RHEL 7.9,https://blog.xlab.qianxin.com/analysis_of_new_melofee_variant_en/
+2026-12-10,The Hacker News,47,Hidden in Plain Sight: StormStealer's MP4 Steganography Infection Chain  | Point Wild,https://www.pointwild.com/threat-intelligence/hidden-in-plain-sight-stormstealers-mp4-steganography-infection-chain/
+2026-12-10,The Hacker News,6,NESTLE: TARGETED BY EMPERADOR & THE CABAL RANSOMWARE – THE RAVEN FILE,https://theravenfile.com/2026/12/09/nestle-targeted-by-emperador-the-cabal-ransomware/
+2026-12-09,piyolog,30,HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog,https://blog.flatt.tech/entry/hashicorp_repo_compromise
+2026-12-09,piyolog,5,"HashiCorp signing keys stolen, repos tampered with",https://www.thestack.technology/hashicorp-signing-keys-stolen-repos-tampered-with/
