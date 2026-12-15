@@ -55,3 +55,10 @@ date,vendor,iocs,title,blog url
 2026-12-14,The Hacker News,28,zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and Windows MCP Use,https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised
 2026-12-14,The Hacker News,13,Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware | Socket,https://socket.dev/blog/zotero-mcp-compromise
 2026-12-14,The Hacker News,22,zotero-mcp-server Compromised: Malicious 0.18.1 on PyPI and Docker Images | SafeDep,https://safedep.io/blog/zotero-mcp-server-pypi-compromise
+2026-12-15,Sophos,9,Additional details on Cisco FMC attacks delivering Cyclops Blink,https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink
+2026-12-15,Securelist,23,Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT,https://securelist.com/tr/valleyrat-targets-belarus/122281/
+2026-12-15,BleepingComputer,13,NEMESIIS FILELESS STAGE-2 TURF WAR (NmsLoader & yk_aio.dll) — BLACKFISH DEFENDER ARCHIVE,https://blackfish-defended.com/research/nemesiis-fileless-stage2-turf-war/
+2026-12-15,BleepingComputer,60,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET | Huntress,http://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+2026-12-15,The Hacker News,149,19 Malicious Firefox Add-ons Steal Banking Credentials From Banco do Brasil Corporate Customers | So,https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil
+2026-12-15,The Hacker News,57,"NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?",https://www.acronis.com/en/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/
+2026-12-15,The Hacker News,5,From NemesIIS exploit to Weaxor ransomware in 57 seconds | ThreatDown,https://www.threatdown.com/blog/from-nemesiis-exploit-to-weaxor-ransomware-in-57-seconds/
