@@ -59,3 +59,12 @@ date,vendor,iocs,title,blog url
 2026-12-15,The Hacker News,57,"NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?",https://www.acronis.com/en/tru/posts/nemesiis-48-hours-in-who-is-exploiting-cve-2026-142748-and-what-they-want/
 2026-12-15,The Hacker News,18,"NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Upd",https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
 2026-12-10,piyolog,13,NemesIIS (CVE-2026-142748): What We Know So Far,https://blog.previdian.com/nemesiis-cve-2026-142748-what-we-know-so-far/
+2026-12-16,ProofPoint,30,Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing,https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing
+2026-12-16,DarkReading,220,Operation Fake Badge: From GitHub-Hosted Lures to Remote Access Infrastructure | Group-IB Blog,https://www.group-ib.com/blog/operation-fake-badge/
+2026-12-16,The Hacker News,19,Pendlock: A Rust Implant That Only Unlocks for Its Victim,https://businessinsights.bitdefender.com/pendlock-rust-implant-malware-research
+2026-12-16,The Hacker News,12,Unsolicited audits: how AuditTeam masks ransomware | Securelist,https://securelist.com/auditteam-opsagent-forced-audit/122031/
+2026-12-16,The Hacker News,11,"Technical Advisory: AhsayCBS Exploitation Chain (CVE-2026-105133, CVE-2026-105134)",https://www.bitdefender.com/en-us/blog/businessinsights/technical-advisory-ahsaycbs-exploitation-chain-cve-2026-105133-cve-2026-105134
+2026-12-16,The Hacker News,40,Android devices ship with firmware-level malware | SOPHOS,https://www.sophos.com/en-us/blog/android-devices-ship-with-firmware-level-malware
+2026-12-16,The Hacker News,116,Keenadu the tablet conqueror and the links between major Android botnets | Securelist,https://securelist.com/keenadu-android-backdoor/118913/
+2026-12-17,piyolog,54,UNC5174’s evolution in China’s ongoing cyber warfare: From SNOWLIGHT to VShell | Sysdig,https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell
+2026-12-17,piyolog,8,AI agents prefer specific disposable email services during identity attacks  | Threat Intelligence,https://www.okta.com/blog/threat-intelligence/ai-agents-prefer-specific-disposable-email-services-during-ident/
