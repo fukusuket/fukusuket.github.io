@@ -69,3 +69,15 @@ date,vendor,iocs,title,blog url
 2026-12-17,The Hacker News,15,Internet Storm Center Diary 2026-12-17 - SANS ISC,https://isc.sans.edu/diary.html?storyid=33360
 2026-12-17,The Hacker News,10,“PaperCut” – Card skimmer hit 80 US newspaper checkouts,https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer
 2026-12-17,The Hacker News,9,Magecart Hits the Fortune 100: Lowe's Infected With a Payment Card Skimmer,https://blog.report-uri.com/magecart-hits-the-fortune-100-lowes-infected-with-a-payment-card-skimmer/
+2026-12-17,The Hacker News,17,Phantom Squatting: AI-Hallucinated Domains as a Software Supply Chain Vector,https://unit42.paloaltonetworks.com/phantom-squatting-hallucinated-web-domains/
+2026-12-18,The Hacker News,41,Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress,https://www.huntress.com/blog/hostile-harbor-phishing-kit?hnt=ihgbmxbgrtpk
+2026-12-18,The Hacker News,7,RedLogin phishing kit analysis | Threat Intelligence,https://pushsecurity.com/threat-intelligence/redlogin
+2026-12-18,The Hacker News,64,CyberXTron Uncovers Emerging AI-Assisted RatHat Campaign Using Gemini to Target Indian Oil Consumers,https://cyberxtron.com/resources/blogs/cyberxtron-uncovers-emerging-ai-assisted-rathat-campaign-using-gemini-to-target-indian-oil-consumers--8482
+2026-12-18,The Hacker News,10,From BlackCat to Panda Workshop: Inside the Evolving C2 Panel Behind RATHat | Cleafy,https://www.cleafy.com/cleafy-labs/from-blackcat-to-panda-workshop-inside-the-evolving-c2-panel-behind-rathat
+2026-12-18,The Hacker News,26,"Swipe Right for SILENTLOOP: Inside UAC-0244's ""Ukrainian Queens"" Campaign - Synaptic Security Blog",https://blog.synapticsystems.de/swipe-right-for-silentloop-inside-uac-0244s-ukrainian-queens-campaign/
+2026-12-18,The Hacker News,11,VZLoader backdoor: Fake FTK Imager download installs malware,https://expel.com/blog/vzloader-backdoor-fake-ftk-imager/
+2026-12-18,The Hacker News,24,"Lupovis - Blog | IIS2Bleed from the attackers' side: a 60,488-server target list and a five-request ",https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe
+2026-12-18,The Hacker News,20,Lupovis - Blog | NemesIIS in Japan: one operator swept 934 IIS servers and confirmed three,https://www.lupovis.io/blog/nemesiis-japan-operator-934-servers-three-confirmed
+2026-12-18,The Hacker News,26,CNCERT：关于新型僵尸网络VeilDHT大范围传播的风险提示 - 安全内参 | 决策者的网络安全知识库,https://www.secrss.com/articles/95215
+2026-12-18,The Hacker News,6,Camouflaged ARTEX used against LLM gateways and gift card vendors - NorForge,https://norforge.com/blog/camouflaged-artex
+2026-12-18,The Hacker News,8,LOLA AI Agent: Storm-3358's Bank Intrusions Exposed,https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions
