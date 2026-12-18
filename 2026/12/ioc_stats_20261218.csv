@@ -54,3 +54,7 @@ date,vendor,iocs,title,blog url
 2026-12-17,piyolog,6,Cairn Used In China-Nexus AI-Assisted Attack | ThreatLabz,https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
 2026-12-17,piyolog,54,UNC5174’s evolution in China’s ongoing cyber warfare: From SNOWLIGHT to VShell | Sysdig,https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell
 2026-12-17,piyolog,8,AI agents prefer specific disposable email services during identity attacks  | Threat Intelligence,https://www.okta.com/blog/threat-intelligence/ai-agents-prefer-specific-disposable-email-services-during-ident/
+2026-12-18,Unit42(Palo Alto Networks),4,The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement,https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/
+2026-12-18,Censys,24,Gophish at Global Scale: Tracing a Multi-Continent Phishing Campaign,https://censys.com/blog/gophish-at-global-scale-tracing-a-multi-continent-phishing-campaign/
+2026-12-18,Elastic Security Labs,37,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke
+2026-12-18,The Hacker News,62,KongTuke ClickFix comes for a Canadian treasure: Canada Dry | Ohey,https://ohey.ca/research/kongtuke-canada-dry-clickfix/
