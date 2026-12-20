@@ -46,3 +46,7 @@ date,vendor,iocs,title,blog url
 2026-12-17,piyolog,6,Cairn Used In China-Nexus AI-Assisted Attack | ThreatLabz,https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
 2026-12-17,piyolog,54,UNC5174’s evolution in China’s ongoing cyber warfare: From SNOWLIGHT to VShell | Sysdig,https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell
 2026-12-17,piyolog,8,AI agents prefer specific disposable email services during identity attacks  | Threat Intelligence,https://www.okta.com/blog/threat-intelligence/ai-agents-prefer-specific-disposable-email-services-during-ident/
+2026-12-14,DarkReading,9,"AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poiso",https://www.air.security/blog-posts/ai-hulud
+2026-12-14,DarkReading,51,StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing | Volexity,https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/
+2026-12-17,DarkReading,30,Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing | Proofpoin,https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing?__scribleNoAutoLoadToolbar=true
+2026-12-15,The Hacker News,13,NEMESIIS FILELESS STAGE-2 TURF WAR (NmsLoader & yk_aio.dll) — BLACKFISH DEFENDER ARCHIVE,https://blackfish-defended.com/research/nemesiis-fileless-stage2-turf-war/
