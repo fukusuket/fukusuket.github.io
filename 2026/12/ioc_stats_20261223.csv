@@ -58,3 +58,10 @@ date,vendor,iocs,title,blog url
 2026-12-17,piyolog,8,AI agents prefer specific disposable email services during identity attacks  | Threat Intelligence,https://www.okta.com/blog/threat-intelligence/ai-agents-prefer-specific-disposable-email-services-during-ident/
 2026-12-22,piyolog,9,Web Experimentation security incident update,https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update
 2026-12-22,piyolog,18,Inside DarkSword: An iOS Exploit Kit Spread via Hacked Websites,https://www.iverify.com/blog/darksword-ios-exploit-kit-explained
+2026-12-23,Microsoft Security Blog,27,Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance a,https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
+2026-12-23,DarkReading,32,SyncPress: Multi-Crime Ops on Hacked WordPress Sites | Netskope Threat Labs,https://threatlabs.netskope.com/blog/2026/12/syncpress-multi-crime-ops
+2026-12-23,The Hacker News,26,Agentic Offensive Framework: Game Download Malware | Censys,https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/
+2026-12-23,The Hacker News,38,ARTEX: Agentic Asbestos - Censys,https://censys.com/blog/artex-agentic-asbestos/
+2026-12-23,The Hacker News,44,WA Extractor and WA Sync: Inside a large-scale WhatsApp account-theft operation in Asia Pacific,https://www.acronis.com/en/tru/posts/wa-extractor-and-wa-sync-inside-a-large-scale-whatsapp-account-theft-operation/
+2026-12-23,The Hacker News,20,2026 WhatsApp PDF Malware Investigation,https://171k.my/2026/11/25/whatsapppdfmalware/
+2026-12-23,The Hacker News,90,PoisonXドライバを用いた日本組織への攻撃キャンペーン | LAC WATCH,https://www.lac.co.jp/lacwatch/report/20260604_004759.html
