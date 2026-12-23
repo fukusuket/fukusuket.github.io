@@ -1,0 +1,60 @@
+date,vendor,iocs,title,blog url
+2026-12-17,Fortinet,19,From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign,https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign
+2026-12-18,Unit42(Palo Alto Networks),4,The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement,https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/
+2026-12-23,Cyble,37,Cargo Hijack: Three-Pronged Attack on European Logistics,https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/
+2026-12-16,ESET WeLiveSecurity,6,IIS servers under siege: Inside a week of mass NemesIIS exploitation,https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/
+2026-12-17,ESET WeLiveSecurity,21,Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS,https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/
+2026-12-17,Symantec Threat Intelligence,3,Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft,https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft
+2026-12-18,Censys,23,Gophish at Global Scale: Tracing a Multi-Continent Phishing Campaign,https://censys.com/blog/gophish-at-global-scale-tracing-a-multi-continent-phishing-campaign/
+2026-12-18,Elastic Security Labs,37,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke
+2026-12-22,BleepingComputer,90,"LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a W",https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+2026-12-22,BleepingComputer,14,"Game Cheats, Real Theft: Malware Lures Across 3,500+ Hugging Face Spaces - JFrog Security Research",https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/
+2026-12-16,DarkReading,220,Operation Fake Badge: From GitHub-Hosted Lures to Remote Access Infrastructure | Group-IB Blog,https://www.group-ib.com/blog/operation-fake-badge/
+2026-12-17,DarkReading,30,Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing | Proofpoin,https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing?__scribleNoAutoLoadToolbar=true
+2026-12-21,DarkReading,4,"Internet Crime Complaint Center (IC3) | North Korean TraderTraitor Operated Fictitious Company ""CITA",https://www.ic3.gov/PSA/2026/PSA261217
+2026-12-17,The Hacker News,10,“PaperCut” – Card skimmer hit 80 US newspaper checkouts,https://guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer
+2026-12-17,The Hacker News,9,Magecart Hits the Fortune 100: Lowe's Infected With a Payment Card Skimmer,https://blog.report-uri.com/magecart-hits-the-fortune-100-lowes-infected-with-a-payment-card-skimmer/
+2026-12-17,The Hacker News,3,"Update: Card-skimming code also found on Lowe’s, Spectrum, and VEVOR — InfoHawk News",https://www.infohawk.com/news/2026-12-17-update-skimmers
+2026-12-17,The Hacker News,3,Credit card skimming scripts using WebRTC found on popular shopping sites — InfoHawk News,https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer
+2026-12-17,The Hacker News,17,Phantom Squatting: AI-Hallucinated Domains as a Software Supply Chain Vector,https://unit42.paloaltonetworks.com/phantom-squatting-hallucinated-web-domains/
+2026-12-18,The Hacker News,41,Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress,https://www.huntress.com/blog/hostile-harbor-phishing-kit?hnt=ihgbmxbgrtpk
+2026-12-18,The Hacker News,7,RedLogin phishing kit analysis | Threat Intelligence,https://pushsecurity.com/threat-intelligence/redlogin
+2026-12-18,The Hacker News,64,CyberXTron Uncovers Emerging AI-Assisted RatHat Campaign Using Gemini to Target Indian Oil Consumers,https://cyberxtron.com/resources/blogs/cyberxtron-uncovers-emerging-ai-assisted-rathat-campaign-using-gemini-to-target-indian-oil-consumers--8482
+2026-12-18,The Hacker News,10,From BlackCat to Panda Workshop: Inside the Evolving C2 Panel Behind RATHat | Cleafy,https://www.cleafy.com/cleafy-labs/from-blackcat-to-panda-workshop-inside-the-evolving-c2-panel-behind-rathat
+2026-12-18,The Hacker News,26,"Swipe Right for SILENTLOOP: Inside UAC-0244's ""Ukrainian Queens"" Campaign - Synaptic Security Blog",https://blog.synapticsystems.de/swipe-right-for-silentloop-inside-uac-0244s-ukrainian-queens-campaign/
+2026-12-18,The Hacker News,11,VZLoader backdoor: Fake FTK Imager download installs malware,https://expel.com/blog/vzloader-backdoor-fake-ftk-imager/
+2026-12-18,The Hacker News,30,"Lupovis - Blog | IIS2Bleed from the attackers' side: a 60,488-server target list and a five-request ",https://www.lupovis.io/blog/iis2bleed-attacker-toolkits-60488-targets-five-request-probe
+2026-12-18,The Hacker News,26,Lupovis - Blog | NemesIIS in Japan: one operator swept 934 IIS servers and confirmed three,https://www.lupovis.io/blog/nemesiis-japan-operator-934-servers-three-confirmed
+2026-12-18,The Hacker News,26,CNCERT：关于新型僵尸网络VeilDHT大范围传播的风险提示 - 安全内参 | 决策者的网络安全知识库,https://www.secrss.com/articles/95215
+2026-12-18,The Hacker News,17,Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2,https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/
+2026-12-18,The Hacker News,6,Camouflaged ARTEX used against LLM gateways and gift card vendors - NorForge,https://norforge.com/blog/camouflaged-artex
+2026-12-18,The Hacker News,8,LOLA AI Agent: Storm-3358's Bank Intrusions Exposed,https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions
+2026-12-18,The Hacker News,53,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows ,https://www.iru.com/blog/randapp-iranian-espionage-campaign
+2026-12-18,The Hacker News,62,KongTuke ClickFix comes for a Canadian treasure: Canada Dry | Ohey,https://ohey.ca/research/kongtuke-canada-dry-clickfix/
+2026-12-21,The Hacker News,5,TraderTraitor vs Contagious Interview - A Look at Binance's Initial Incident Report,https://radar.securityalliance.org/tradertraitor-vs-contagious-interview-a-look-at-binances-initial-incident-report/
+2026-12-21,The Hacker News,49,Tracing Contagious Interview's Git and ClickFix attacks to the same OtterCandy infrastructure,https://radar.securityalliance.org/tracing-contagious-interviews-git-and-clickfix-attacks-to-the-same-ottercandy-infrastructure/
+2026-12-21,The Hacker News,4,Attacks abusing Git clean filter by WaterPlum | セキュリティナレッジ | NTTセキュリティ・ジャパン株式会社,https://jp.security.ntt/insights_resources/tech_blog/waterplum_git_clean_en/
+2026-12-21,The Hacker News,4,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infosteali,https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/
+2026-12-21,The Hacker News,94,"Globalso breach drives 5,918-host iOS exploit campaign | Ohey",https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+2026-12-21,The Hacker News,514,MoldyRoost: A Malvertising Machine Built to Deliver iOS Exploits,https://blog.confiant.com/p/moldyroost-a-malvertising-machine
+2026-12-21,The Hacker News,32,An iPhone Exploit Kit on Lavazza’s Websites (AH-GL-2026-005),https://intel.askharis.com/global/ah-gl-2026-005/
+2026-12-21,The Hacker News,88,"One iPhone Exploit Kit, Hundreds of Websites (AH-GL-2026-006)",https://intel.askharis.com/global/ah-gl-2026-006/
+2026-12-21,The Hacker News,19,Fork Pull Requests Stole Build Secrets and AWS Credentials | OX Security,https://www.ox.security/blog/fork-pull-requests-build-secrets-aws-credentials/
+2026-12-21,The Hacker News,16,"Fork Pull Request Attack Returns With a New Account: Genesis, tRPC and Chakra UI Hit Again | SafeDep",https://safedep.io/blog/fork-pull-request-attack-returns-trpc-chakra-ui-genesis
+2026-12-21,The Hacker News,40,Malicious Agent Skills on skills.sh Drop a Windows Stealer | SafeDep,https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer
+2026-12-21,The Hacker News,23,Is Silver Fox expanding its reach? ValleyRAT detected in Belarus | Securelist,https://securelist.com/tr/valleyrat-targets-belarus/122281/
+2026-12-21,The Hacker News,13,ValleyRAT is spreading disguised as adware | Securelist,https://securelist.com/valleyrat-backdoor-adware/121175/
+2026-12-22,The Hacker News,13,Ivanti ITSM incident: Nomios SOC findings and guidance | Nomios UK,https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-nomios-soc-findings-guidance/
+2026-12-22,The Hacker News,20,Demon Cookies Microsoft 365 AiTM Phishing Kit | ZeroBEC,https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit
+2026-12-22,The Hacker News,20,Claude Free Tokens Scam: 70 NovaTokens Phishing Panels | ZeroBEC,https://zerobec.com/blog/claude-free-tokens-scam-novatokens-phishing
+2026-12-22,The Hacker News,30,Spotlight: Operator-Approved Bank Phishing - Cloaked Vishing Kits Backed by Telegram Calling Tools -,https://urlscan.io/blog/2026/12/15/Jugged-Vishing-Toolkit/
+2026-12-23,The Hacker News,25,"Ivanti ITSM incident: Technical analysis, Microsoft 365… | Nomios UK",https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-technical-analysis/
+2026-12-23,The Hacker News,12,Investigating the ScyllaDB Cloud Security Incident: CI Credential Theft and Control-Plane Access | N,https://nebusec.ai/research/scylladb-security-incident/
+2026-12-23,The Hacker News,43,iOS Exploit Kits Hide in the Front Pages of Global News Sites,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+2026-12-23,The Hacker News,11,End-of-Support Kentico Websites Are Serving an iPhone Exploit Kit (AH-GL-2026-007),https://intel.askharis.com/global/ah-gl-2026-007/
+2026-12-23,The Hacker News,40,"One iPhone Exploit Service, Many Customers: Active Victims by Channel (AH-GL-2026-008)",https://intel.askharis.com/global/ah-gl-2026-008/
+2026-12-17,piyolog,6,Cairn Used In China-Nexus AI-Assisted Attack | ThreatLabz,https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
+2026-12-17,piyolog,54,UNC5174’s evolution in China’s ongoing cyber warfare: From SNOWLIGHT to VShell | Sysdig,https://www.sysdig.com/blog/unc5174-chinese-threat-actor-vshell
+2026-12-17,piyolog,8,AI agents prefer specific disposable email services during identity attacks  | Threat Intelligence,https://www.okta.com/blog/threat-intelligence/ai-agents-prefer-specific-disposable-email-services-during-ident/
+2026-12-22,piyolog,9,Web Experimentation security incident update,https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update
+2026-12-22,piyolog,18,Inside DarkSword: An iOS Exploit Kit Spread via Hacked Websites,https://www.iverify.com/blog/darksword-ios-exploit-kit-explained
