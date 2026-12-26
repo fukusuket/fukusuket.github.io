@@ -1,0 +1,53 @@
+date,vendor,iocs,title,blog url
+2026-12-23,Microsoft Security Blog,27,Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance a,https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
+2026-12-23,Cyble,37,Cargo Hijack: Three-Pronged Attack on European Logistics,https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/
+2026-12-21,The Hacker News,21,Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS,https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/
+2026-12-21,The Hacker News,94,"Globalso breach drives 5,918-host iOS exploit campaign | Ohey",https://ohey.ca/research/globalso-zmli-ios-exploit-breach/
+2026-12-21,The Hacker News,514,MoldyRoost: A Malvertising Machine Built to Deliver iOS Exploits,https://blog.confiant.com/p/moldyroost-a-malvertising-machine
+2026-12-21,The Hacker News,32,An iPhone Exploit Kit on Lavazza’s Websites (AH-GL-2026-005),https://intel.askharis.com/global/ah-gl-2026-005/
+2026-12-21,The Hacker News,88,"One iPhone Exploit Kit, Hundreds of Websites (AH-GL-2026-006)",https://intel.askharis.com/global/ah-gl-2026-006/
+2026-12-21,The Hacker News,19,Fork Pull Requests Stole Build Secrets and AWS Credentials | OX Security,https://www.ox.security/blog/fork-pull-requests-build-secrets-aws-credentials/
+2026-12-21,The Hacker News,16,"Fork Pull Request Attack Returns With a New Account: Genesis, tRPC and Chakra UI Hit Again | SafeDep",https://safedep.io/blog/fork-pull-request-attack-returns-trpc-chakra-ui-genesis
+2026-12-21,The Hacker News,90,"LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a W",https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+2026-12-21,The Hacker News,40,Malicious Agent Skills on skills.sh Drop a Windows Stealer | SafeDep,https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer
+2026-12-21,The Hacker News,23,Is Silver Fox expanding its reach? ValleyRAT detected in Belarus | Securelist,https://securelist.com/tr/valleyrat-targets-belarus/122281/
+2026-12-21,The Hacker News,13,ValleyRAT is spreading disguised as adware | Securelist,https://securelist.com/valleyrat-backdoor-adware/121175/
+2026-12-21,The Hacker News,10,"An Analysis of ValleyRAT Infection Campaigns from Fake Installers, Japanese Malicious Emails",https://www.levelblue.com/blogs/spiderlabs-blog/an-analysis-of-valleyrat-infection-campaigns-from-fake-installers-japanese-malicious-emails
+2026-12-22,The Hacker News,13,Ivanti ITSM incident: Nomios SOC findings and guidance | Nomios UK,https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-nomios-soc-findings-guidance/
+2026-12-22,The Hacker News,20,Demon Cookies Microsoft 365 AiTM Phishing Kit | ZeroBEC,https://zerobec.com/blog/demon-cookies-microsoft-365-aitm-phishing-kit
+2026-12-22,The Hacker News,20,Claude Free Tokens Scam: 70 NovaTokens Phishing Panels | ZeroBEC,https://zerobec.com/blog/claude-free-tokens-scam-novatokens-phishing
+2026-12-22,The Hacker News,30,Spotlight: Operator-Approved Bank Phishing - Cloaked Vishing Kits Backed by Telegram Calling Tools -,https://urlscan.io/blog/2026/12/15/Jugged-Vishing-Toolkit/
+2026-12-23,The Hacker News,25,"Ivanti ITSM incident: Technical analysis, Microsoft 365… | Nomios UK",https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-technical-analysis/
+2026-12-23,The Hacker News,13,Investigating the ScyllaDB Cloud Security Incident: CI Credential Theft and Control-Plane Access | N,https://nebusec.ai/research/scylladb-security-incident/
+2026-12-23,The Hacker News,43,iOS Exploit Kits Hide in the Front Pages of Global News Sites,https://www.iverify.com/blog/ios-exploit-kits-global-news-sites
+2026-12-23,The Hacker News,11,End-of-Support Kentico Websites Are Serving an iPhone Exploit Kit (AH-GL-2026-007),https://intel.askharis.com/global/ah-gl-2026-007/
+2026-12-23,The Hacker News,40,"One iPhone Exploit Service, Many Customers: Active Victims by Channel (AH-GL-2026-008)",https://intel.askharis.com/global/ah-gl-2026-008/
+2026-12-23,The Hacker News,26,Agentic Offensive Framework: Game Download Malware | Censys,https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/
+2026-12-23,The Hacker News,38,ARTEX: Agentic Asbestos - Censys,https://censys.com/blog/artex-agentic-asbestos/
+2026-12-23,The Hacker News,44,WA Extractor and WA Sync: Inside a large-scale WhatsApp account-theft operation in Asia Pacific,https://www.acronis.com/en/tru/posts/wa-extractor-and-wa-sync-inside-a-large-scale-whatsapp-account-theft-operation/
+2026-12-23,The Hacker News,20,2026 WhatsApp PDF Malware Investigation,https://171k.my/2026/11/25/whatsapppdfmalware/
+2026-12-23,The Hacker News,90,PoisonXドライバを用いた日本組織への攻撃キャンペーン | LAC WATCH,https://www.lac.co.jp/lacwatch/report/20260604_004759.html
+2026-12-23,The Hacker News,10,From BlackCat to Panda Workshop: Inside the Evolving C2 Panel Behind RATHat | Cleafy,https://www.cleafy.com/cleafy-labs/from-blackcat-to-panda-workshop-inside-the-evolving-c2-panel-behind-rathat
+2026-12-24,The Hacker News,117,Inside a new InstallFix campaign delivered via Bing search,https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning
+2026-12-24,The Hacker News,59,SEO poisoning campaign leverages Gemini and Claude Code impersonation to deliver infostealer,https://blog.eclecticiq.com/seo-poisoning-campaign-leverages-gemini-and-claude-code-impersonation-to-deliver-infostealer
+2026-12-24,The Hacker News,28,"Spotted, Traced, Shut Down: Inside LastPass's Response to the LimoLane Phishing Campaign",https://blog.lastpass.com/posts/limolane-phishing-campaign
+2026-12-24,The Hacker News,10,New evasion method spotted in PyPI: the malicious pickle in asyn-scan - JFrog Security Research,https://research.jfrog.com/post/port-scanner-to-telegram-backdoor/
+2026-12-24,The Hacker News,11,Agent Takeout: Hugging Face Model Delivers a RAT and Monero Miner Exclusively to Agents - JFrog Secu,https://research.jfrog.com/post/agent-akeout-hugging-face-model-delivers-a-ret-and-monero-miner-exclusively-to-agents/
+2026-12-24,The Hacker News,21,FrameFinger ClickFix: full-screen iframe and finger | Ohey,https://ohey.ca/threats/clickfix/framefinger/
+2026-12-24,The Hacker News,60,“PartyLine” – The card-skimming crew behind PaperCut,https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages
+2026-12-24,The Hacker News,3,"Update: Card-skimming code also found on Lowe’s, Spectrum, and VEVOR — InfoHawk News",https://www.infohawk.com/news/2026-12-17-update-skimmers
+2026-12-24,The Hacker News,21,Magecart Supply Chain Attack: UserWay Accessibility Widget Compromised,https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/
+2026-12-24,The Hacker News,9,Card skimmer on Spectrum's checkout used WebRTC to steal payment data - Source Defense,https://sourcedefense.com/resources/sd-research/card-skimmer-on-spectrums-checkout-used-webrtc-to-steal-payment-data/
+2026-12-24,The Hacker News,16,Card Skimming Off the Record - Jscrambler Blog,https://jscrambler.com/blog/card-skimming-off-the-record/
+2026-12-24,The Hacker News,71,"One Attacker Toolkit, Four Third-Party Providers: Inside a WebRTC Magecart Campaign - Source Defense",https://sourcedefense.com/resources/sd-research/one-attacker-toolkit-four-third-party-providers-inside-a-webrtc-magecart-campaign/
+2026-12-24,The Hacker News,136,"Christmas 2026 card skimming: five families, 2,197 sites | Ohey",https://ohey.ca/research/christmas-2026-checkout-skimmers/
+2026-12-24,The Hacker News,14,RTCGnaw: a contract-backed WooCommerce card skimmer | Ohey,https://ohey.ca/threats/web-skimmers/rtcgnaw/
+2026-12-24,The Hacker News,96,Three checkout card skimmers still live on 402 stores | Ohey,https://ohey.ca/research/three-holiday-checkout-skimmers-december-2026/
+2026-12-24,The Hacker News,123,Hiding C2 on the blockchain: a ClickFix campaign on Windows and macOS - StrikeReady | AI-Powered Sec,https://www.strikeready.com/blog/clickfix-blockchain-c2-windows-macos
+2026-12-25,The Hacker News,5,"Adoptium CI Incident: Two Bot Accounts Exposed Release Secrets, Reached Azure, and Re-Signed a Temur",https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin
+2026-12-25,The Hacker News,19,"Gen Blogs | An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugi",https://www.gendigital.com/blog/insights/research/lazarus-blindingcan-attack-chain
+2026-12-25,The Hacker News,37,WordPress File-Upload Plugins Exploited | Censys,https://censys.com/blog/operator-mass-exploits-wordpress-file-upload-plugins-university-firewall/
+2026-12-25,The Hacker News,93,Hunting Known and Unknown AI Offensive Frameworks: A Practical Field Guide,https://hunt.io/blog/hunting-ai-offensive-frameworks
+2026-12-22,piyolog,9,Web Experimentation security incident update,https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update
+2026-12-22,piyolog,18,Inside DarkSword: An iOS Exploit Kit Spread via Hacked Websites,https://www.iverify.com/blog/darksword-ios-exploit-kit-explained
+2026-12-25,piyolog,12,Agentic Intrusions in the Wild: Familiar Tactics at an Unprecedented Speed - Arctic Wolf,https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/
