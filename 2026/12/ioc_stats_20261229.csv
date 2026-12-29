@@ -64,3 +64,5 @@ date,vendor,iocs,title,blog url
 2026-12-27,piyolog,102,Internet Crime Complaint Center (IC3) | Cyber Actors Use Super Intelligence to Automate Attacks Agai,https://www.ic3.gov/PSA/2026/PSA261205
 2026-12-27,piyolog,5,AI悪用攻撃インフラの追跡から見えた長期的対処の課題について - JPCERT/CC Eyes | JPCERTコーディネーションセンター公式ブログ,https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html
 2026-12-27,piyolog,77,Agentic Attacks in the Wild: ARTEX & Offensive AI Frameworks | Wiz Blog,https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks
+2026-12-29,Fortinet,15,Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data,https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data
+2026-12-29,The Hacker News,15,"Rapid7 Detected Exploitation of CVE-2026-90436 against Atlassian Confluence Data Center, N-able N-ce",https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited/
