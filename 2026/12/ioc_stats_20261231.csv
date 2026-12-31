@@ -38,3 +38,4 @@ date,vendor,iocs,title,blog url
 2026-12-27,piyolog,102,Internet Crime Complaint Center (IC3) | Cyber Actors Use Super Intelligence to Automate Attacks Agai,https://www.ic3.gov/PSA/2026/PSA261205
 2026-12-27,piyolog,5,AI悪用攻撃インフラの追跡から見えた長期的対処の課題について - JPCERT/CC Eyes | JPCERTコーディネーションセンター公式ブログ,https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html
 2026-12-27,piyolog,77,Agentic Attacks in the Wild: ARTEX & Offensive AI Frameworks | Wiz Blog,https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks
+2026-12-30,The Hacker News,12,NetScaler C2: CVE-2026-88771 Exploitation Operation - SOCRadar,https://socradar.io/research/netscaler-c2-cve-2026-88771-exploitation/
