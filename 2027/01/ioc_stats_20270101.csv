@@ -1,0 +1,45 @@
+date,vendor,iocs,title,blog url
+2026-12-29,Fortinet,15,Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data,https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data
+2026-12-28,Huntress Labs,3,"Public ""Halo2Shell"" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",https://www.huntress.com/blog/halo2shell-halopsa
+2026-12-28,Unit42(Palo Alto Networks),56,Abuse With RMMs: The Needle in a Haystack,https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
+2026-12-31,Unit42(Palo Alto Networks),49,"Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/
+2026-12-28,Elastic Security Labs,23,How we traced an AWS intrusion to three CyberStrikeAI hosts,https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure
+2026-12-30,BleepingComputer,32,EtherSnake: a zero-detection MSI that hides its C2 on Ethereum,https://tuxxin.com/blog/ethersnake-msi-ethereum-c2
+2026-12-30,BleepingComputer,19,SynkLoader: when you throw in everything but the kitchen sink | Expel,https://expel.com/blog/synkloader-when-you-throw-in-everything-but-the-kitchen-sink/
+2026-12-27,piyolog,20,2026年に観測した攻撃グループKimsukyによる攻撃活動 - JPCERT/CC Eyes | JPCERTコーディネーションセンター公式ブログ,https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html
+2026-12-27,piyolog,34,北東アジアを狙うKimsukyの攻撃を分析 正規の遠隔操作ツールを悪用 | NSHC（エヌエスエイチシー）,https://www.enki.co.kr/jp/media-center/blog/inside-kimsuky-s-abuse-of-legitimate-remote-control-tools-across-northeast-asia
+2026-12-27,piyolog,164,Kimsuky’s Operation GitPower Targeting Ukraine Behind the Front Lines of Russia’s War,https://www.genians.co.kr/en/blog/threat_intelligence/operation-gitpower
+2026-12-27,piyolog,16,Malware and Phishing Analysis Report - f8adbea62ff58587267d39b04fbcd784df1886e9d8c1b212348a9d95d133f,https://www.joesecurity.org/reports/report-7d62e779a769e120ac8f0c5a8bd4e968.html
+2026-12-27,piyolog,102,Internet Crime Complaint Center (IC3) | Cyber Actors Use Super Intelligence to Automate Attacks Agai,https://www.ic3.gov/PSA/2026/PSA261205
+2026-12-27,piyolog,5,AI悪用攻撃インフラの追跡から見えた長期的対処の課題について - JPCERT/CC Eyes | JPCERTコーディネーションセンター公式ブログ,https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html
+2026-12-27,piyolog,77,Agentic Attacks in the Wild: ARTEX & Offensive AI Frameworks | Wiz Blog,https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks
+2026-12-25,The Hacker News,37,WordPress File-Upload Plugins Exploited | Censys,https://censys.com/blog/operator-mass-exploits-wordpress-file-upload-plugins-university-firewall/
+2026-12-25,The Hacker News,93,Hunting Known and Unknown AI Offensive Frameworks: A Practical Field Guide,https://hunt.io/blog/hunting-ai-offensive-frameworks
+2026-12-26,The Hacker News,137,"Christmas 2026 card skimming: five families, 2,197 sites | Ohey",https://ohey.ca/research/christmas-2026-checkout-skimmers/
+2026-12-28,The Hacker News,30,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT | SafeDep,https://safedep.io/blog/raster-svg-npm-svg-dropper
+2026-12-28,The Hacker News,5,"Adoptium CI Incident: Two Bot Accounts Exposed Release Secrets, Reached Azure, and Re-Signed a Temur",https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin
+2026-12-28,The Hacker News,25,AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import,https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack
+2026-12-28,The Hacker News,29,"Lupovis - Blog | Two crews, one table: how attackers are emptying LiteLLM gateways of AI provider ke",https://www.lupovis.io/blog/litellm-gateways-ai-provider-keys-two-crews
+2026-12-28,The Hacker News,3,Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft | SECURITY.COM,https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft
+2026-12-28,The Hacker News,3,"Public ""Halo2Shell"" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers | Huntr",https://www.huntress.com/blog/halo2shell-halopsa?hnt=ihgbmxbgrtpk
+2026-12-28,The Hacker News,13,Investigating the ScyllaDB Cloud Security Incident: CI Credential Theft and Control-Plane Access | N,https://nebusec.ai/research/scylladb-security-incident/
+2026-12-28,The Hacker News,40,Malicious Agent Skills on skills.sh Drop a Windows Stealer | SafeDep,https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer
+2026-12-28,The Hacker News,23,Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer - StepSecurity,https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer
+2026-12-28,The Hacker News,90,"LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a W",https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+2026-12-28,The Hacker News,14,"Game Cheats, Real Theft: Malware Lures Across 3,500+ Hugging Face Spaces - JFrog Security Research",https://research.jfrog.com/post/hf-spaces-market-cheats-but-serves-malware/
+2026-12-29,The Hacker News,15,"Rapid7 Detected Exploitation of CVE-2026-90436 against Atlassian Confluence Data Center, N-able N-ce",https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited/
+2026-12-30,The Hacker News,90,iPhone Stealer Hides Its Server List in Nike and Facebook Logos,https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos
+2026-12-30,The Hacker News,14,Ad-served iPhone exploit kit,https://ios-exploit-kit-report.pages.dev/
+2026-12-30,The Hacker News,15,RPG Stealer: Signed macOS stealer and RAT posing as a Chrome updater,https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/
+2026-12-30,The Hacker News,19,AmcaStealer Analysis: Chrome App-Bound Encryption Bypass,https://threatmon.io/amcastealer-chrome-app-bound-encryption-bypass/
+2026-12-30,The Hacker News,12,NetScaler C2: CVE-2026-88771 Exploitation Operation - SOCRadar,https://socradar.io/research/netscaler-c2-cve-2026-88771-exploitation/
+2026-12-31,The Hacker News,25,"Lupovis - Blog | An AI agent was aimed at Ukraine's police network. It never got in, but it emptied ",https://www.lupovis.io/blog/ai-agent-ukraine-police-network-municipal-platform-breach
+2026-12-31,The Hacker News,10,Halo2Shell CVE-2026-160777: Halo Patching and Hunting – ThreatDefence,https://threatdefence.com/article/halo2shell-cve-2026-160777-halopsa-haloitsm-patching-hunting
+2026-12-31,The Hacker News,48,Lupovis - Blog | A Monero crew turned the PaperCut and Halo2Shell flaws into mining routes within a ,https://www.lupovis.io/blog/papercut-halo2shell-monero-crew-p2s
+2026-12-31,The Hacker News,20,Lupovis - Blog | Before CVE-2026-149118: an AI agent rode an older ActiveMQ bug into a company's doc,https://www.lupovis.io/blog/activemq-ai-agent-alfresco-before-cve-2026-149118
+2027-01-01,The Hacker News,15,Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data | FortiGuard Labs,https://www.fortinet.com/blog/threat-research/portuguese-pop-up-campaign-uses-browser-extensions-to-steal-financial-data
+2027-01-01,The Hacker News,14,PHANTOMPULSE revisited: a new resolver and persistent PowerShell,https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell
+2027-01-01,The Hacker News,14,Shellpanel: GitHub CI Hijacked to Exploit CVE-2026-41940,https://blog.gitguardian.com/shellpanel-github-ci-internet-scanner/
+2027-01-01,The Hacker News,19,ESXi ransomware: why it is dangerous and how to defend against it | Securelist,https://securelist.com/esxi-ransomware/121959/
+2027-01-01,The Hacker News,41,LostTrust Revival Tied to Eclipse Ransomware Targets US,https://socradar.io/blog/losttrust-revival-eclipse-ransomware-targets-us/
+2027-01-01,The Hacker News,13,ProjectDiscovery Supply Chain Incident: What to Do | SafeDep,https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates
